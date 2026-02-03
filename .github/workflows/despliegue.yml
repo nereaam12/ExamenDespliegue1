@@ -3,7 +3,7 @@ name: CI/CD CalculadoraDNI
 on:
   push:
     branches:
-      - master
+      - main
 
 jobs:
   test:
